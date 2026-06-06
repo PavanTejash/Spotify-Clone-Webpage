@@ -1,0 +1,358 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+        font-family: SpotifyMixUI, CircularSp, Helvetica, Arial, sans-serif;
+}
+nav{
+    /* border: 2px solid; */
+    height: 70px;
+    background-color: black;
+    display: flex;
+   justify-content: space-around;
+   color: white;
+
+}
+nav div{
+    /* border: 2px solid red; */
+   width: 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+}
+nav li:hover{
+color: green;
+cursor: pointer;
+}
+nav div+div{
+   
+   width: 43%;
+   justify-content: flex-end;
+   
+}
+svg{
+height: 30px;
+fill: white;
+}
+nav ol{
+    /* border: 2px solid green; */
+    list-style: none;
+    display: flex;
+    width:80%;
+    align-items: center;
+    justify-content: space-between;
+   /* justify-content: flex-end; */
+    font-size: 14px;
+    font-weight: 600;
+  
+}
+main{
+    background: url('https://wwwmarketing.scdn.co/static/images/free/desktop-hero.jpeg') center 40%/100%  no-repeat;
+height: 530px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    text-align: center;
+
+
+}
+main h1{
+    color: white;
+    font-size: 65px;
+    letter-spacing: -3px;
+    /* border: 2px solid; */
+    height: 180px;
+    width: 700px;
+        /* font-family: var(--encore-title-font-stack); */
+
+    
+}
+main button{
+    border: 2px solid white;
+    height: 50px;
+    width: 150px;
+    border-radius: 25px;
+    background-color: white;
+    font: 20px;
+    font-weight: 600;
+    background-origin: none;
+}
+main div{
+    height: 300px;
+    width: 40%;
+}
+#sec1{
+    /* border: 2px solid; */
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 40px;
+
+}
+#sec1 h1{
+    font-size: 40px;
+    text-align: center;
+}
+#sec1 aside{
+    /* border: 2px solid; */
+    height: 400px;
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    gap: 20px;
+}
+
+#sec1 div{
+    /* border: 2px solid; */
+    height: 350px;
+    width: 250px;
+    text-align: center;
+    /* gap: 40px; */
+}
+#sec1 h3{
+    /* border: 2px solid; */
+    height: 40px;
+    justify-content: center;
+   text-align: center;
+   /* gap: 20px; */
+   padding: 3%;
+   font-size: 20px;
+   font-weight: 700;
+}
+#sec1 p{
+    line-height: 25px;
+}
+
+
+#sec2{
+    /* border: 2px solid; */
+    height: 450px;
+    background: url('https://wwwmarketing.scdn.co/static/images/free/mobile_benefit.png') center  bottom  no-repeat rgb(30, 215, 96);
+/* background-position:  50%; */
+/* bottom: -10%; */
+}
+
+#sec2 h1{
+    /* justify-content: center;
+    align-items: center; */
+    text-align: center;
+    font-size: 45px;
+   
+}
+
+
+#sec3{
+    /* border: 2px solid; */
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 60px;
+    align-items: center;
+   /* box-sizing: border-box; */
+}
+#sec3 h1{
+text-align: center;
+font-size:40px ;
+
+}
+#sec3 aside{
+   
+    height: 350px;
+    width: 80%;
+    /* gap: 60%; */
+    /* display: flex; */
+    /* justify-content: center;
+    align-items: center; */
+}
+#sec3 summary{
+    list-style: none;
+    height: 70px;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 25px;
+    display: list-item;
+}
+#sec3 summary:hover{
+text-decoration: underline;
+cursor: pointer;
+background-color: #f5f5f5;
+}
+#sec3 details{
+    border-bottom: 1px solid lightgrey;
+    /* box-sizing: border-box; */
+}
+#sec3 font{
+    color: green;
+    font-weight: 600;
+}
+#sec3 p{
+    padding-left: 25px;
+}
+#sec3 span{
+    float: right;
+}
+#sec4{
+    /* border: 2px solid; */
+    background: url('https://wwwmarketing.scdn.co/static/images/free/tablet-closing.jpeg') center 40%/100%  no-repeat;
+height: 453px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    text-align: center;
+
+
+}
+#sec4 h1{
+    color: white;
+    font-size: 63px;
+    letter-spacing: -3px;
+    /* border: 2px solid; */
+    height: 100px;
+    width: 630px;
+        /* font-family: var(--encore-title-font-stack); */
+
+    
+}
+#sec4 button{
+    /* border: 2px solid white; */
+    height: 50px;
+    width: 150px;
+    border-radius: 25px;
+    background-color: white;
+    font: 20px;
+    font-weight: 600;
+    border: none;
+}
+#sec4 div{
+    height: 300px;
+    width: 35%;
+}
+footer{
+    /* border: 2px solid; */
+    height: 520px;
+    background-color: black;
+    display: flex;
+    color: white;
+    justify-content:center;
+    align-items: center;
+    flex-direction: column;
+    
+    gap: 20%;
+}
+footer svg{
+    height: 35px;
+    fill: white;
+}
+footer section{
+     /* border: 2px solid red; */
+    height: 250px;
+    width: 60%;
+    gap:40px;
+    /* background-color: black; */
+    display: flex;
+    justify-content: space-around;
+  
+   
+}
+
+footer section ol{
+       list-style: none;
+       /* border: 2px solid; */
+   /* width: 100%; */
+   line-height: 20px;
+    /* display: flex; */
+    text-transform: capitalize;
+   
+
+}
+footer section ul{
+    /* border: 2px solid green; */
+    display: flex;
+    width: 130%;
+    list-style: none;
+    justify-content: space-between;
+    font-size: 20px;
+   
+
+}
+
+
+footer section ul>i{
+  
+    display: flex;
+   
+    /* border: 2px solid red; */
+  
+     height: 70px;
+    width: 70px;
+   border-radius: 50%;
+      background-color:#2e2e31 ;
+    color: white;
+    text-align: center;
+    align-content: center;
+
+}
+
+footer ol>li:hover{
+   color: green;
+   cursor: pointer;
+
+}
+
+footer section ol>li:first-child{
+color:rgba(213, 211,211, 0.548);
+font-size: 11px;
+font-weight: 600;
+letter-spacing: 1px;
+text-transform: uppercase;
+}
+
+
+footer aside ol>li{
+    font-size: 13px;
+    color: rgba(211, 211, 211, 0.548);
+}
+
+  
+
+
+ footer aside{
+     width:65%;
+    height: 60px;
+       /* border: 2px solid red; */
+    border: flex;
+    justify-content: space-between;
+}
+footer aside ol{
+    /* border: 2px solid green; */
+    list-style: none;
+    display: flex;
+    width:550px;
+    justify-content: space-between;
+  
+}
+footer aside ul{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+flex-direction: column;
+/* border: 2px solid red; */
+height: 50px;
+
+
+}
+footer aside ul>li{
+    display: flex;
+    justify-content: flex-end;
+     font-size: 13px;
+    color: rgba(211, 211, 211, 0.548);
+}
+footer aside li:hover{
+color: green;
+cursor: pointer;
+}
